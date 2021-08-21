@@ -19,15 +19,15 @@ If you wish to toggle with the specifications on the left-side of the screen, th
 
 From there, add "**&_pgn=<x>**" where <x> is the page number of the search whose data you want to scrape. Typically, you'll only set this to page 1, as the most relevant info tends to be here. If you wish to go through multiple pages of data, you could add a 'for' loop that edits the url to increment the page number from 1 to whatever page you want to end at.
 
-https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/AddPageNumb.JPG
+![](https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/AddPageNumb.JPG)
 
 Once you've added the page number to the url, copy paste it into the single quotes ' ' in line 66 of the code.
 
-https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/CopyPasteURL.JPG
+![](https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/CopyPasteURL.JPG)
 
 At this point, we've successfully added the first input to the code. To add the second, take the number of hits from the search page (boxed in red below)...
 
-https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/FindNumberOfHits.JPG
+![](https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/FindNumberOfHits.JPG)
 
 ...and set the variable 'numberOfHits' on line 67 of the code equal to it.
 
