@@ -9,6 +9,7 @@ In this case, the dependencies are the `requests` and `bs4` modules. If struggli
 To do so, we'll need two things: (1) A valid URL for an Ebay search and (2) The number of hits for said search.
 
 To start, first go to Ebay.com and search up an item that you want info on.
+
 ![](https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/EbayWebsite.JPG)
 
 ![](https://github.com/lub34/Ebay-Webscraper-for-Getting-Average-Product-Price/blob/main/Media/EbayGenericSearch.JPG)
